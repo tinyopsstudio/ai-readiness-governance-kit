@@ -55,7 +55,9 @@ Use the crosswalk to connect each planning question to a starter-kit artifact an
 
 ## Need an AI Policy?
 
-TinyOps Studio LLC offers a fixed-scope [AI Acceptable Use Policy Starter](https://whop.com/joined/tinyops-studio-llc/products/ai-acceptable-use-policy-starter/) for $499. It covers one organization with up to 25 staff and three AI tools, with a leadership-ready policy draft, approved-tools register, approval workflow, incident rules, rollout checklist, and one consolidated revision round.
+Prefer to customize the materials yourself? The [AI Acceptable Use Policy Template Pack](https://tinyopsstudio.gumroad.com/l/ai-acceptable-use-policy-template-pack) is $79 and includes an editable policy, approved-tools register, rollout checklist, and customization guide.
+
+TinyOps Studio LLC also offers a fixed-scope [AI Acceptable Use Policy Starter](https://whop.com/joined/tinyops-studio-llc/products/ai-acceptable-use-policy-starter/) for $499. It covers one organization with up to 25 staff and three AI tools, with a leadership-ready policy draft, approved-tools register, approval workflow, incident rules, rollout checklist, and one consolidated revision round.
 
 Delivery target is three business days after complete intake. This is an operational policy starter, not legal advice, a cybersecurity audit, certification, or a guarantee of compliance.
 
