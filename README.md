@@ -53,6 +53,12 @@ The crosswalk uses the four functions in the [NIST AI Risk Management Framework]
 
 Use the crosswalk to connect each planning question to a starter-kit artifact and named evidence. It is intentionally narrower than a complete AI RMF implementation and is not a certification, conformity assessment, legal opinion, security audit, or claim of regulatory compliance.
 
+## Need an AI Policy?
+
+TinyOps Studio LLC offers a fixed-scope [AI Acceptable Use Policy Starter](https://whop.com/joined/tinyops-studio-llc/products/ai-acceptable-use-policy-starter/) for $499. It covers one organization with up to 25 staff and three AI tools, with a leadership-ready policy draft, approved-tools register, approval workflow, incident rules, rollout checklist, and one consolidated revision round.
+
+Delivery target is three business days after complete intake. This is an operational policy starter, not legal advice, a cybersecurity audit, certification, or a guarantee of compliance.
+
 ## Need an External Review?
 
 TinyOps Studio LLC offers a fixed-scope [AI Readiness & Governance Diagnostic](https://tinyopsstudio.com/ai-readiness-governance-sprint) for $2,500. It covers up to 50 staff and eight candidate use cases, with a readiness snapshot, prioritized register, governance gap memo, vendor scorecard, and 60-day action plan.
