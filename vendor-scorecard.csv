@@ -1,0 +1,14 @@
+criterion,weight_percent,score_1_to_5,evidence,red_flag_or_unknown,owner,next_action
+Data retention and deletion,12,,,,,
+Use of customer data for training,12,,,,,
+Identity access and least privilege,8,,,,,
+Logging audit and exportability,8,,,,,
+Model documentation and limitations,8,,,,,
+Security controls and independent evidence,10,,,,,
+Incident notification and response,8,,,,,
+Subprocessors and data locations,8,,,,,
+Availability recovery and support,6,,,,,
+Contract portability and exit path,8,,,,,
+Human oversight and configurable safeguards,6,,,,,
+Applicable compliance evidence,6,,,,,
+

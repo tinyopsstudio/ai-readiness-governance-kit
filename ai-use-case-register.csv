@@ -1,0 +1,3 @@
+use_case,business_owner,problem_or_decision,current_process,people_affected,data_categories,system_dependencies,human_decision_boundary,business_value_1_to_5,readiness_1_to_5,delivery_effort_1_to_5,risk_1_to_5,evidence_quality_1_to_5,first_test,success_measure,hard_stop_condition,status
+SAMPLE - Support inbox triage,Support Operations,Slow routing of inbound requests,Shared inbox manually reviewed by an operator,Support staff and customers,"Message content; customer contact data","Email; ticketing system",AI may suggest a category but may not close or reject a request,3,4,2,2,3,Run on 100 previously resolved messages,"At least 90% routing agreement with no critical misroutes",Any sensitive-data exposure or critical request routed incorrectly,Example only
+

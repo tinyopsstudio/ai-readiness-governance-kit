@@ -1,0 +1,10 @@
+period,objective,accountable_owner,required_output,evidence,decision_gate,status
+Days 1-5,Confirm scope outcomes and decision owners,,Approved scope and owner map,,Continue only when one accountable owner is named,Not started
+Days 6-10,Inventory candidate use cases and data categories,,Prioritized use-case register and data inventory,,Remove use cases with unclear purpose or prohibited data,Not started
+Days 11-20,Document governance and vendor gaps,,Gap checklist and vendor scorecard,,Escalate hard-stop risks before pilot design,Not started
+Days 21-30,Design one bounded pilot,,Pilot plan baseline test set and acceptance criteria,,Approve only if rollback and human oversight are workable,Not started
+Days 31-40,Run controlled tests,,Dated test results and issue log,,Stop on critical safety privacy or decision-boundary failure,Not started
+Days 41-50,Prepare operating controls,,Runbook monitoring plan incident path and training record,,Production requires named operators and review cadence,Not started
+Days 51-55,Review evidence with stakeholders,,Decision memo with open risks and costs,,Approve redesign or stop with rationale,Not started
+Days 56-60,Commit the next 90 days,,Funded roadmap with owners dates and checkpoints,,No work item proceeds without owner evidence and success measure,Not started
+
