@@ -11,6 +11,7 @@ The kit is designed for an internal working session. It does not certify complia
 - `governance-gap-checklist.csv`: evidence-oriented checks for ownership, data boundaries, approvals, monitoring, and incidents.
 - `vendor-scorecard.csv`: a weighted scorecard for comparing AI vendors and tools.
 - `60-day-action-plan.csv`: a sequenced template for turning findings into accountable work.
+- `nist-ai-rmf-planning-crosswalk.csv`: an optional planning view across the NIST AI RMF functions Govern, Map, Measure, and Manage.
 
 ## 15-Minute Start
 
@@ -46,6 +47,12 @@ For every important answer, capture one of:
 
 "We believe" is a prompt for more evidence, not a completed control.
 
+## Optional NIST AI RMF Planning Crosswalk
+
+The crosswalk uses the four functions in the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) as a planning lens. NIST describes the framework and its [Playbook](https://airc.nist.gov/airmf-resources/playbook/) as voluntary resources, and the Playbook is not a checklist to follow in full.
+
+Use the crosswalk to connect each planning question to a starter-kit artifact and named evidence. It is intentionally narrower than a complete AI RMF implementation and is not a certification, conformity assessment, legal opinion, security audit, or claim of regulatory compliance.
+
 ## Need an External Review?
 
 TinyOps Studio LLC offers a fixed-scope [AI Readiness & Governance Diagnostic](https://tinyopsstudio.com/ai-readiness-governance-sprint) for $2,500. It covers up to 50 staff and eight candidate use cases, with a readiness snapshot, prioritized register, governance gap memo, vendor scorecard, and 60-day action plan.
@@ -55,4 +62,3 @@ Purchase and fulfillment are handled through the [TinyOps Whop checkout](https:/
 ## License
 
 MIT. See `LICENSE`.
-
